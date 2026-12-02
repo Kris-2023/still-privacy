@@ -20,11 +20,13 @@
     <nav aria-label="语言"><a href="#english" lang="en">English</a></nav>
     <section aria-labelledby="zh-title">
       <h1 id="zh-title">极简右键鼠标手势 · 隐私政策</h1>
-      <p>适用版本 0.2.1 · 更新于 2026-11-13 · 发布者 Kris-2023</p>
+      <p>更新于 2026-12-02 · 发布者 Kris-2023</p>
       <h2>网页访问与手势</h2>
       <p>扩展在普通 HTTP 和 HTTPS 网页中识别右键手势。它使用当前网站的主机名应用站点规则，检查手势起点是否在可编辑区域，并在按住右键时临时使用鼠标坐标识别手势和显示轨迹。设置页的录入与练习区也会临时处理鼠标坐标。</p>
+      <h2>恢复标签页</h2>
+      <p>自 0.4.1 起，执行恢复手势时，扩展会查询 Chrome 本地最近关闭的标签页和窗口，使用最近一条标签页的会话 ID 恢复该标签页。扩展不保存或发送列表，也不读取其他设备同步的会话。</p>
       <h2>本地设置与删除</h2>
-      <p>扩展使用 Chrome 的本机扩展存储保存你选择的站点规则、手势绑定、轨迹和动作提示偏好。站点规则包含主机名。手势绑定包含方向组合、对应动作和启用状态。原始鼠标坐标、练习轨迹、访问记录和已执行的手势不会写入长期存储。你可以在设置里更改规则和手势，卸载扩展会移除本机扩展存储。</p>
+      <p>扩展使用 Chrome 的本机扩展存储保存你选择的站点规则、手势绑定、面板主题、轨迹和动作提示偏好。站点规则包含主机名。手势绑定包含方向组合、对应动作和启用状态。原始鼠标坐标、练习轨迹、访问记录和已执行的手势不会写入长期存储。你可以在设置里更改规则和手势，卸载扩展会移除本机扩展存储。</p>
       <h2>数据传输</h2>
       <p>手势识别与设置处理在设备上完成。扩展不向开发者或第三方发送这些信息，也不使用账号、Cookie、分析统计或广告追踪。</p>
 
@@ -33,11 +35,13 @@
     </section>
     <section id="english" lang="en" aria-labelledby="en-title">
       <h1 id="en-title">Still Mouse Gestures Privacy Policy</h1>
-      <p>Version 0.2.1 · Updated November 13, 2026 · Published by Kris-2023</p>
+      <p>Updated December 2, 2026 · Published by Kris-2023</p>
       <h2>Website access and gestures</h2>
       <p>The extension recognizes right-button gestures on ordinary HTTP and HTTPS web pages. It uses the current hostname to apply site rules, checks whether a gesture begins in an editable area, and temporarily uses mouse coordinates to recognize a gesture and show its trail. The recording and practice areas also use mouse coordinates temporarily.</p>
+      <h2>Reopening a tab</h2>
+      <p>Starting with 0.4.1, when you perform the reopen-tab gesture, the extension asks Chrome for its local list of recently closed tabs and windows. It uses the session ID of the most recently closed tab to reopen it. The extension does not save or send the list or access synced sessions from other devices.</p>
       <h2>Local settings and deletion</h2>
-      <p>The extension uses Chrome's local extension storage to keep your site rules, gesture bindings, and trail and action-hint preferences. Site rules include the hostname. Gesture bindings include a direction sequence, an action, and its enabled state. Raw mouse coordinates, practice strokes, visited-page logs, and executed gestures are not kept in persistent storage. You can change your rules and bindings in settings. Uninstalling the extension removes its local extension storage.</p>
+      <p>The extension uses Chrome's local extension storage to keep your site rules, gesture bindings, panel theme, and trail and action-hint preferences. Site rules include the hostname. Gesture bindings include a direction sequence, an action, and its enabled state. Raw mouse coordinates, practice strokes, visited-page logs, and executed gestures are not kept in persistent storage. You can change your rules and bindings in settings. Uninstalling the extension removes its local extension storage.</p>
       <h2>Data transfers</h2>
       <p>Gesture recognition and settings processing stay on your device. The extension does not send this information to the publisher or third parties and does not use accounts, cookies, analytics, or advertising trackers.</p>
 
